@@ -58,7 +58,7 @@ const HOW_IT_WORKS = [
     title: "Collaborate and build together",
     description: "Deliver tasks and earn owner-verified practical experience.",
   },
-];
+]; 
 
 async function FeaturedProjectsGrid() {
   let projects = [];
